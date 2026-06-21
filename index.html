@@ -1,0 +1,1578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NO FLOCKIN — 27 Tracksuit | Designed in South Africa</title>
+    <meta name="description" content="No Flockin 27 Tracksuit — Premium SA streetwear inspired by taxi stripe heritage. 300GSM brushed fleece, cut & sew panels. Limited first drop.">
+    <meta property="og:title" content="NO FLOCKIN — 27 Tracksuit">
+    <meta property="og:description" content="Premium SA streetwear. Taxi stripe heritage. Limited drop.">
+    <meta property="og:type" content="product">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --black: #0a0a0a;
+            --white: #ffffff;
+            --grey: #1a1a1a;
+            --accent: #ff3333;
+            --taxi-red: #e31e24;
+            --taxi-yellow: #ffd700;
+            --taxi-green: #00a651;
+        }
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black);
+            color: var(--white);
+            overflow-x: hidden;
+        }
+        
+        /* Announcement Bar */
+        .announcement {
+            background: var(--white);
+            color: var(--black);
+            text-align: center;
+            padding: 10px;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .announcement span { margin: 0 15px; }
+        
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+            position: sticky;
+            top: 38px;
+            background: rgba(10,10,10,0.95);
+            backdrop-filter: blur(10px);
+            z-index: 999;
+            border-bottom: 1px solid #222;
+        }
+        
+        .logo {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 28px;
+            letter-spacing: 3px;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+        
+        .nav-links a {
+            color: var(--white);
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: opacity 0.3s;
+        }
+        
+        .nav-links a:hover { opacity: 0.6; }
+        
+        .cart-btn {
+            background: var(--white);
+            color: var(--black);
+            border: none;
+            padding: 10px 24px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 12px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .cart-btn:hover { background: var(--accent); color: var(--white); }
+        
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 80px 5%;
+            background: linear-gradient(180deg, var(--black) 0%, #111 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(255,255,255,0.03) 0%, transparent 70%);
+            pointer-events: none;
+        }
+        
+        .hero-badge {
+            display: inline-block;
+            border: 1px solid rgba(255,255,255,0.3);
+            padding: 8px 20px;
+            font-size: 11px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+            animation: fadeInUp 0.8s ease;
+        }
+        
+        .hero h1 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: clamp(60px, 12vw, 140px);
+            line-height: 0.9;
+            letter-spacing: 5px;
+            margin-bottom: 20px;
+            animation: fadeInUp 0.8s ease 0.1s both;
+        }
+        
+        .hero-subtitle {
+            font-size: 16px;
+            font-weight: 300;
+            letter-spacing: 2px;
+            opacity: 0.7;
+            margin-bottom: 40px;
+            animation: fadeInUp 0.8s ease 0.2s both;
+        }
+        
+        .hero-price {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 48px;
+            margin-bottom: 10px;
+            animation: fadeInUp 0.8s ease 0.3s both;
+        }
+        
+        .hero-price span {
+            font-size: 20px;
+            opacity: 0.5;
+            text-decoration: line-through;
+            margin-left: 15px;
+        }
+        
+        .hero-cta {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+            animation: fadeInUp 0.8s ease 0.4s both;
+        }
+        
+        .btn-primary {
+            background: var(--white);
+            color: var(--black);
+            padding: 18px 50px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 700;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+        
+        .btn-primary:hover {
+            background: var(--accent);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+        
+        .btn-secondary {
+            background: transparent;
+            color: var(--white);
+            padding: 18px 50px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            border: 1px solid rgba(255,255,255,0.3);
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+        
+        .btn-secondary:hover {
+            border-color: var(--white);
+            background: rgba(255,255,255,0.05);
+        }
+        
+        .stock-counter {
+            margin-top: 25px;
+            font-size: 13px;
+            opacity: 0.6;
+            animation: fadeInUp 0.8s ease 0.5s both;
+        }
+        
+        .stock-counter strong {
+            color: var(--accent);
+            font-weight: 600;
+        }
+        
+        /* Product Gallery */
+        .product-section {
+            padding: 100px 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .section-header h2 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: clamp(36px, 6vw, 64px);
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+        }
+        
+        .section-header p {
+            font-size: 15px;
+            opacity: 0.6;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+        
+        .product-card {
+            background: var(--grey);
+            border: 1px solid #222;
+            overflow: hidden;
+            transition: all 0.4s;
+            cursor: pointer;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+            border-color: #444;
+        }
+        
+        .product-card .image-wrapper {
+            position: relative;
+            aspect-ratio: 1;
+            overflow: hidden;
+            background: #111;
+        }
+        
+        .product-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            transition: transform 0.6s;
+            padding: 20px;
+        }
+        
+        .product-card:hover img {
+            transform: scale(1.05);
+        }
+        
+        .product-card .badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: var(--accent);
+            color: var(--white);
+            padding: 6px 14px;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+        
+        .product-card .badge.new { background: var(--taxi-green); }
+        .product-card .badge.limited { background: var(--taxi-yellow); color: var(--black); }
+        
+        .product-info {
+            padding: 25px;
+        }
+        
+        .product-info h3 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 24px;
+            letter-spacing: 2px;
+            margin-bottom: 8px;
+        }
+        
+        .product-info .price {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+        
+        .product-info .price .old {
+            font-size: 14px;
+            opacity: 0.4;
+            text-decoration: line-through;
+            margin-left: 10px;
+        }
+        
+        .color-options {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+        
+        .color-dot {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            border: 2px solid transparent;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .color-dot.active { border-color: var(--white); }
+        .color-dot.black { background: #0a0a0a; border: 1px solid #444; }
+        .color-dot.grey { background: #888; }
+        
+        .size-selector {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+        
+        .size-btn {
+            width: 40px;
+            height: 40px;
+            border: 1px solid #444;
+            background: transparent;
+            color: var(--white);
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 12px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .size-btn:hover, .size-btn.active {
+            background: var(--white);
+            color: var(--black);
+            border-color: var(--white);
+        }
+        
+        .size-btn.disabled {
+            opacity: 0.3;
+            cursor: not-allowed;
+        }
+        
+        .add-to-cart {
+            width: 100%;
+            background: var(--white);
+            color: var(--black);
+            border: none;
+            padding: 16px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .add-to-cart:hover {
+            background: var(--accent);
+            color: var(--white);
+        }
+        
+        /* Features */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            padding: 80px 5%;
+            background: #0d0d0d;
+            border-top: 1px solid #222;
+            border-bottom: 1px solid #222;
+        }
+        
+        .feature {
+            text-align: center;
+            padding: 20px;
+        }
+        
+        .feature-icon {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+        
+        .feature h3 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 20px;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+        
+        .feature p {
+            font-size: 14px;
+            opacity: 0.6;
+            line-height: 1.6;
+        }
+        
+        /* Specs Section */
+        .specs-section {
+            padding: 100px 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .specs-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: start;
+        }
+        
+        @media (max-width: 768px) {
+            .specs-grid { grid-template-columns: 1fr; }
+        }
+        
+        .spec-image {
+            position: sticky;
+            top: 120px;
+        }
+        
+        .spec-image img {
+            width: 100%;
+            border-radius: 4px;
+        }
+        
+        .specs-list {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+        
+        .spec-item {
+            border-bottom: 1px solid #222;
+            padding-bottom: 25px;
+        }
+        
+        .spec-item h4 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 18px;
+            letter-spacing: 2px;
+            margin-bottom: 8px;
+            color: var(--accent);
+        }
+        
+        .spec-item p {
+            font-size: 14px;
+            opacity: 0.7;
+            line-height: 1.6;
+        }
+        
+        /* Size Guide */
+        .size-guide {
+            padding: 80px 5%;
+            background: #0d0d0d;
+        }
+        
+        .size-tabs {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+        
+        .size-tab {
+            background: transparent;
+            border: 1px solid #444;
+            color: var(--white);
+            padding: 12px 30px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 13px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .size-tab.active {
+            background: var(--white);
+            color: var(--black);
+            border-color: var(--white);
+        }
+        
+        .size-table-wrapper {
+            overflow-x: auto;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .size-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+        
+        .size-table th {
+            background: var(--grey);
+            padding: 16px;
+            text-align: center;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            font-size: 12px;
+            border-bottom: 2px solid var(--white);
+        }
+        
+        .size-table td {
+            padding: 16px;
+            text-align: center;
+            border-bottom: 1px solid #222;
+            transition: background 0.3s;
+        }
+        
+        .size-table tr:hover td {
+            background: rgba(255,255,255,0.03);
+        }
+        
+        .size-table .highlight {
+            background: rgba(255,51,51,0.1);
+            color: var(--accent);
+            font-weight: 700;
+        }
+        
+        /* Reviews */
+        .reviews {
+            padding: 100px 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .review-card {
+            background: var(--grey);
+            border: 1px solid #222;
+            padding: 35px;
+            transition: all 0.3s;
+        }
+        
+        .review-card:hover {
+            border-color: #444;
+        }
+        
+        .stars {
+            color: var(--taxi-yellow);
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+        
+        .review-text {
+            font-size: 15px;
+            line-height: 1.7;
+            margin-bottom: 20px;
+            opacity: 0.9;
+        }
+        
+        .reviewer {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .reviewer-avatar {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #333, #555);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 16px;
+        }
+        
+        .reviewer-info h4 {
+            font-size: 14px;
+            font-weight: 600;
+        }
+        
+        .reviewer-info p {
+            font-size: 12px;
+            opacity: 0.5;
+        }
+        
+        /* Newsletter */
+        .newsletter {
+            padding: 100px 5%;
+            text-align: center;
+            background: linear-gradient(180deg, var(--black) 0%, #111 100%);
+            border-top: 1px solid #222;
+        }
+        
+        .newsletter h2 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: clamp(32px, 5vw, 56px);
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+        }
+        
+        .newsletter p {
+            font-size: 15px;
+            opacity: 0.6;
+            margin-bottom: 40px;
+        }
+        
+        .newsletter-form {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            max-width: 500px;
+            margin: 0 auto;
+            flex-wrap: wrap;
+        }
+        
+        .newsletter-form input {
+            flex: 1;
+            min-width: 250px;
+            background: var(--grey);
+            border: 1px solid #444;
+            color: var(--white);
+            padding: 16px 24px;
+            font-family: 'Inter', sans-serif;
+            font-size: 14px;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+        
+        .newsletter-form input:focus {
+            border-color: var(--white);
+        }
+        
+        .newsletter-form input::placeholder {
+            color: rgba(255,255,255,0.3);
+        }
+        
+        /* Footer */
+        footer {
+            padding: 60px 5%;
+            border-top: 1px solid #222;
+            text-align: center;
+        }
+        
+        .footer-links {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .footer-links a {
+            color: rgba(255,255,255,0.5);
+            text-decoration: none;
+            font-size: 13px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover { color: var(--white); }
+        
+        .social-links {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-bottom: 30px;
+        }
+        
+        .social-links a {
+            width: 45px;
+            height: 45px;
+            border: 1px solid #444;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            text-decoration: none;
+            font-size: 18px;
+            transition: all 0.3s;
+        }
+        
+        .social-links a:hover {
+            background: var(--white);
+            color: var(--black);
+            border-color: var(--white);
+        }
+        
+        footer p {
+            font-size: 12px;
+            opacity: 0.4;
+            letter-spacing: 1px;
+        }
+        
+        /* Cart Drawer */
+        .cart-overlay {
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(0,0,0,0.8);
+            z-index: 2000;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.4s;
+        }
+        
+        .cart-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .cart-drawer {
+            position: fixed;
+            top: 0; right: -450px;
+            width: 450px;
+            max-width: 100%;
+            height: 100vh;
+            background: var(--black);
+            border-left: 1px solid #222;
+            z-index: 2001;
+            padding: 40px;
+            transition: right 0.4s ease;
+            overflow-y: auto;
+        }
+        
+        .cart-drawer.active { right: 0; }
+        
+        .cart-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #222;
+        }
+        
+        .cart-header h2 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 28px;
+            letter-spacing: 2px;
+        }
+        
+        .close-cart {
+            background: none;
+            border: none;
+            color: var(--white);
+            font-size: 28px;
+            cursor: pointer;
+        }
+        
+        .cart-item {
+            display: flex;
+            gap: 20px;
+            padding: 20px 0;
+            border-bottom: 1px solid #222;
+        }
+        
+        .cart-item img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            background: var(--grey);
+        }
+        
+        .cart-item-details h4 {
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+        
+        .cart-item-details p {
+            font-size: 13px;
+            opacity: 0.5;
+            margin-bottom: 10px;
+        }
+        
+        .qty-control {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .qty-control button {
+            width: 30px;
+            height: 30px;
+            border: 1px solid #444;
+            background: transparent;
+            color: var(--white);
+            cursor: pointer;
+            font-size: 16px;
+        }
+        
+        .cart-footer {
+            position: sticky;
+            bottom: 0;
+            background: var(--black);
+            padding-top: 20px;
+            border-top: 1px solid #222;
+        }
+        
+        .cart-total {
+            display: flex;
+            justify-content: space-between;
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        
+        .checkout-btn {
+            width: 100%;
+            background: var(--white);
+            color: var(--black);
+            border: none;
+            padding: 18px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 700;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .checkout-btn:hover {
+            background: var(--accent);
+            color: var(--white);
+        }
+        
+        /* Mobile Menu */
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--white);
+            font-size: 24px;
+            cursor: pointer;
+        }
+        
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .mobile-menu-btn { display: block; }
+            .product-grid { grid-template-columns: 1fr; }
+            .hero h1 { font-size: 48px; }
+            .cart-drawer { width: 100%; }
+        }
+        
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .scroll-reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s ease;
+        }
+        
+        .scroll-reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Toast Notification */
+        .toast {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--white);
+            color: var(--black);
+            padding: 16px 32px;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 1px;
+            z-index: 3000;
+            opacity: 0;
+            transition: all 0.4s ease;
+        }
+        
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Announcement Bar -->
+    <div class="announcement">
+        <span>🇿🇦 DESIGNED IN SOUTH AFRICA</span>
+        <span>FREE SHIPPING OVER R800</span>
+        <span>LIMITED FIRST DROP — 27 TRACKSUIT</span>
+        <span>BUY NOW PAY LATER • PAYFLEX AVAILABLE</span>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">NO FLOCKIN</div>
+        <ul class="nav-links">
+            <li><a href="#shop">Shop</a></li>
+            <li><a href="#collection">The 27 Collection</a></li>
+            <li><a href="#specs">Specs</a></li>
+            <li><a href="#sizes">Size Guide</a></li>
+            <li><a href="#story">Our Story</a></li>
+        </ul>
+        <div style="display: flex; gap: 15px; align-items: center;">
+            <button class="cart-btn" onclick="toggleCart()">
+                CART (<span id="cart-count">0</span>)
+            </button>
+            <button class="mobile-menu-btn">☰</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div>
+            <div class="hero-badge">New Drop — 2026</div>
+            <h1>NO FLOCKIN</h1>
+            <p class="hero-subtitle">Designed in South Africa • Born from the Streets</p>
+            <div class="hero-price">
+                R1,899
+                <span>R2,299</span>
+            </div>
+            <div class="hero-cta">
+                <a href="#shop" class="btn-primary">Shop Now</a>
+                <a href="#collection" class="btn-secondary">View Collection</a>
+            </div>
+            <p class="stock-counter">
+                <strong>Only 27 units</strong> per colourway • <strong>12 left</strong> in M/Black
+            </p>
+        </div>
+    </section>
+
+    <!-- Product Section -->
+    <section class="product-section" id="shop">
+        <div class="section-header scroll-reveal">
+            <h2>27 TRACKSUIT</h2>
+            <p>Premium heavyweight cut-and-sew tracksuit. Taxi stripe heritage. Two colourways. Limited drop.</p>
+        </div>
+        
+        <div class="product-grid">
+            <!-- Black Tracksuit -->
+            <div class="product-card scroll-reveal">
+                <div class="image-wrapper">
+                    <span class="badge">New Drop</span>
+                    <img src="assets/tracksuit_black_flat.png" alt="27 Tracksuit - Black" id="black-img">
+                </div>
+                <div class="product-info">
+                    <h3>27 TRACKSUIT — BLACK</h3>
+                    <div class="price">
+                        R1,899 <span class="old">R2,299</span>
+                    </div>
+                    <div class="color-options">
+                        <div class="color-dot black active" onclick="switchColor('black', 'black')" title="Pantone Black 6C"></div>
+                        <div class="color-dot grey" onclick="switchColor('black', 'grey')" title="Cool Gray 3C"></div>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" onclick="selectSize(this, 'XS')">XS</button>
+                        <button class="size-btn" onclick="selectSize(this, 'S')">S</button>
+                        <button class="size-btn active" onclick="selectSize(this, 'M')">M</button>
+                        <button class="size-btn" onclick="selectSize(this, 'L')">L</button>
+                        <button class="size-btn disabled" onclick="selectSize(this, 'XL')">XL</button>
+                    </div>
+                    <button class="add-to-cart" onclick="addToCart('27 Tracksuit - Black', 1899, 'black')">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <!-- Grey Tracksuit -->
+            <div class="product-card scroll-reveal">
+                <div class="image-wrapper">
+                    <span class="badge new">New Drop</span>
+                    <img src="assets/tracksuit_grey_flat.png" alt="27 Tracksuit - Grey" id="grey-img">
+                </div>
+                <div class="product-info">
+                    <h3>27 TRACKSUIT — GREY</h3>
+                    <div class="price">
+                        R1,899 <span class="old">R2,299</span>
+                    </div>
+                    <div class="color-options">
+                        <div class="color-dot black" onclick="switchColor('grey', 'black')" title="Pantone Black 6C"></div>
+                        <div class="color-dot grey active" onclick="switchColor('grey', 'grey')" title="Cool Gray 3C"></div>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" onclick="selectSize(this, 'XS')">XS</button>
+                        <button class="size-btn" onclick="selectSize(this, 'S')">S</button>
+                        <button class="size-btn" onclick="selectSize(this, 'M')">M</button>
+                        <button class="size-btn active" onclick="selectSize(this, 'L')">L</button>
+                        <button class="size-btn" onclick="selectSize(this, 'XL')">XL</button>
+                    </div>
+                    <button class="add-to-cart" onclick="addToCart('27 Tracksuit - Grey', 1899, 'grey')">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <!-- Top Only -->
+            <div class="product-card scroll-reveal">
+                <div class="image-wrapper">
+                    <span class="badge limited">Limited</span>
+                    <img src="assets/tracksuit_black_detail.png" alt="27 Tracksuit Top">
+                </div>
+                <div class="product-info">
+                    <h3>27 TRACKSUIT TOP</h3>
+                    <div class="price">R1,099</div>
+                    <div class="color-options">
+                        <div class="color-dot black active" title="Pantone Black 6C"></div>
+                        <div class="color-dot grey" title="Cool Gray 3C"></div>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" onclick="selectSize(this, 'XS')">XS</button>
+                        <button class="size-btn" onclick="selectSize(this, 'S')">S</button>
+                        <button class="size-btn active" onclick="selectSize(this, 'M')">M</button>
+                        <button class="size-btn" onclick="selectSize(this, 'L')">L</button>
+                        <button class="size-btn" onclick="selectSize(this, 'XL')">XL</button>
+                    </div>
+                    <button class="add-to-cart" onclick="addToCart('27 Tracksuit Top', 1099, 'black')">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <!-- Pants Only -->
+            <div class="product-card scroll-reveal">
+                <div class="image-wrapper">
+                    <span class="badge limited">Limited</span>
+                    <img src="assets/tracksuit_grey_detail.png" alt="27 Tracksuit Pants">
+                </div>
+                <div class="product-info">
+                    <h3>27 TRACKSUIT PANTS</h3>
+                    <div class="price">R899</div>
+                    <div class="color-options">
+                        <div class="color-dot black" title="Pantone Black 6C"></div>
+                        <div class="color-dot grey active" title="Cool Gray 3C"></div>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" onclick="selectSize(this, 'XS')">XS</button>
+                        <button class="size-btn" onclick="selectSize(this, 'S')">S</button>
+                        <button class="size-btn active" onclick="selectSize(this, 'M')">M</button>
+                        <button class="size-btn" onclick="selectSize(this, 'L')">L</button>
+                        <button class="size-btn" onclick="selectSize(this, 'XL')">XL</button>
+                    </div>
+                    <button class="add-to-cart" onclick="addToCart('27 Tracksuit Pants', 899, 'grey')">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <div class="feature scroll-reveal">
+            <div class="feature-icon">🧵</div>
+            <h3>Premium Build</h3>
+            <p>300–340GSM brushed fleece. Reinforced seams. Made to last through every season.</p>
+        </div>
+        <div class="feature scroll-reveal">
+            <div class="feature-icon">🇿🇦</div>
+            <h3>SA Heritage</h3>
+            <p>Taxi stripe DNA running sleeve to ankle. Designed here, proud of where we from.</p>
+        </div>
+        <div class="feature scroll-reveal">
+            <div class="feature-icon">✂️</div>
+            <h3>Cut & Sew</h3>
+            <p>Real panels, not prints. Aligned top to bottom, every single time.</p>
+        </div>
+        <div class="feature scroll-reveal">
+            <div class="feature-icon">🔥</div>
+            <h3>Limited Drops</h3>
+            <p>No mass production. Every drop is exclusive, every piece counts.</p>
+        </div>
+    </section>
+
+    <!-- Specs Section -->
+    <section class="specs-section" id="specs">
+        <div class="section-header scroll-reveal">
+            <h2>The 27 Collection</h2>
+            <p>Every detail engineered for the streets</p>
+        </div>
+        
+        <div class="specs-grid">
+            <div class="spec-image scroll-reveal">
+                <img src="assets/tracksuit_black_flat.png" alt="27 Tracksuit Technical Details" id="spec-img">
+            </div>
+            
+            <div class="specs-list">
+                <div class="spec-item scroll-reveal">
+                    <h4>Fabric</h4>
+                    <p>55% Cotton / 45% Polyester — 300–340 GSM brushed fleece with matte finish. No pilling, no fading, minimal shrinkage.</p>
+                </div>
+                <div class="spec-item scroll-reveal">
+                    <h4>Stripe Method</h4>
+                    <p>Cut & sew panels — NOT printed. Red / Yellow / Green SA taxi stripe heritage. Must align top and bottom.</p>
+                </div>
+                <div class="spec-item scroll-reveal">
+                    <h4>Construction</h4>
+                    <p>Reinforced double-stitched stress areas. 2×2 rib knit with high stretch recovery. Nylon matte black zippers.</p>
+                </div>
+                <div class="spec-item scroll-reveal">
+                    <h4>Logo Application</h4>
+                    <p>High-density satin stitch embroidery + matte screen/rubber print fill. Left chest placement, 5–7cm.</p>
+                </div>
+                <div class="spec-item scroll-reveal">
+                    <h4>Details</h4>
+                    <p>Flat cotton drawstrings, matte finish. Side pockets with zipper closure. SA flag woven label on back waist (~1.5–2cm).</p>
+                </div>
+                <div class="spec-item scroll-reveal">
+                    <h4>Packaging</h4>
+                    <p>10×5cm 350GSM matte hangtag. Frosted PE zip-lock polybag (30×40cm). Die-cut vinyl sticker included.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Size Guide -->
+    <section class="size-guide" id="sizes">
+        <div class="section-header scroll-reveal">
+            <h2>Size Guide</h2>
+            <p>All measurements in centimeters</p>
+        </div>
+        
+        <div class="size-tabs">
+            <button class="size-tab active" onclick="switchSizeTab('top')">Tracksuit Top</button>
+            <button class="size-tab" onclick="switchSizeTab('bottom')">Tracksuit Pants</button>
+        </div>
+        
+        <div class="size-table-wrapper">
+            <table class="size-table" id="top-table">
+                <thead>
+                    <tr>
+                        <th>Measurement</th>
+                        <th>XS</th>
+                        <th>S</th>
+                        <th>M</th>
+                        <th>L</th>
+                        <th>XL</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="text-align:left; font-weight:600;">Chest Width (flat)</td>
+                        <td>51</td>
+                        <td>53</td>
+                        <td class="highlight">55</td>
+                        <td>57</td>
+                        <td>59</td>
+                    </tr>
+                    <tr>
+                        <td style="text-align:left; font-weight:600;">Body Length</td>
+                        <td>64</td>
+                        <td>66</td>
+                        <td class="highlight">68</td>
+                        <td>70</td>
+                        <td>72</td>
+                    </tr>
+                    <tr>
+                        <td style="text-align:left; font-weight:600;">Shoulder Width</td>
+                        <td>43</td>
+                        <td>45</td>
+                        <td class="highlight">47</td>
+                        <td>49</td>
+                        <td>51</td>
+                    </tr>
+                    <tr>
+                        <td style="text-align:left; font-weight:600;">Sleeve Length</td>
+                        <td>61</td>
+                        <td>62</td>
+                        <td class="highlight">63</td>
+                        <td>64</td>
+                        <td>65</td>
+                    </tr>
+                    <tr>
+                        <td style="text-align:left; font-weight:600;">Bottom Rib</td>
+                        <td>41</td>
+                        <td>43</td>
+                        <td class="highlight">45</td>
+                        <td>47</td>
+                        <td>49</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <table class="size-table" id="bottom-table" style="display:none;">
+                <thead>
+                    <tr>
+                        <th>Measurement</th>
+                        <th>XS</th>
+                        <th>S</th>
+                        <th>M</th>
+                        <th>L</th>
+                        <th>XL</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="text-align:left; font-weight:600;">Waist (Relaxed)</td>
+                        <td>33</td>
+                        <td>35</td>
+                        <td class="highlight">37</td>
+                        <td>39</td>
+                        <td>41</td>
+                    </tr>
+                    <tr>
+                        <td style="text-align:left; font-weight:600;">Waist (Stretched)</td>
+                        <td>45</td>
+                        <td>47</td>
+                        <td class="highlight">49</td>
+                        <td>51</td>
+                        <td>53</td>
+                    </tr>
+                    <tr>
+                        <td style="text-align:left; font-weight:600;">Hip Width</td>
+                        <td>49</td>
+                        <td>51</td>
+                        <td class="highlight">53</td>
+                        <td>55</td>
+                        <td>57</td>
+                    </tr>
+                    <tr>
+                        <td style="text-align:left; font-weight:600;">Thigh Width</td>
+                        <td>28</td>
+                        <td>29</td>
+                        <td class="highlight">30</td>
+                        <td>31</td>
+                        <td>32</td>
+                    </tr>
+                    <tr>
+                        <td style="text-align:left; font-weight:600;">Leg Opening</td>
+                        <td>11</td>
+                        <td>11.5</td>
+                        <td class="highlight">12.5</td>
+                        <td>13.5</td>
+                        <td>14.5</td>
+                    </tr>
+                    <tr>
+                        <td style="text-align:left; font-weight:600;">Inseam</td>
+                        <td>69</td>
+                        <td>71</td>
+                        <td class="highlight">73</td>
+                        <td>75</td>
+                        <td>77</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="reviews" id="story">
+        <div class="section-header scroll-reveal">
+            <h2>Join The Fam</h2>
+            <p>Real reviews from real people</p>
+        </div>
+        
+        <div class="reviews-grid">
+            <div class="review-card scroll-reveal">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">"The quality is unreal. The stripe detail is clean, the fleece is thick without being heavy. This isn't like any other SA brand I've bought from. It's the real deal."</p>
+                <div class="reviewer">
+                    <div class="reviewer-avatar">T</div>
+                    <div class="reviewer-info">
+                        <h4>Thabo M.</h4>
+                        <p>Johannesburg, SA</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="review-card scroll-reveal">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">"First drop and they came correct. The taxi stripe detail hits different in person — the colours align perfectly sleeve to pants. Waited long for something like this."</p>
+                <div class="reviewer">
+                    <div class="reviewer-avatar">N</div>
+                    <div class="reviewer-info">
+                        <h4>Nandi K.</h4>
+                        <p>Cape Town, SA</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="review-card scroll-reveal">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">"Ordered the grey colourway. The fabric feels premium, the embroidery is clean and the fit is on point. Packaging was next level too. No Flockin is on another level."</p>
+                <div class="reviewer">
+                    <div class="reviewer-avatar">K</div>
+                    <div class="reviewer-info">
+                        <h4>Keamo D.</h4>
+                        <p>Pretoria, SA</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="scroll-reveal">
+            <h2>STAY IN THE LOOP</h2>
+            <p>Be first to know about drops, collabs, restocks, and exclusive access.<br>No spam — just the good stuff.</p>
+            
+            <div style="display: flex; justify-content: center; gap: 30px; margin-bottom: 40px; flex-wrap: wrap;">
+                <div style="text-align: center;">
+                    <div style="font-size: 24px; margin-bottom: 8px;">✦</div>
+                    <div style="font-size: 13px; opacity: 0.7;">Early Drop Access</div>
+                </div>
+                <div style="text-align: center;">
+                    <div style="font-size: 24px; margin-bottom: 8px;">✦</div>
+                    <div style="font-size: 13px; opacity: 0.7;">Exclusive Discounts</div>
+                </div>
+                <div style="text-align: center;">
+                    <div style="font-size: 24px; margin-bottom: 8px;">✦</div>
+                    <div style="font-size: 13px; opacity: 0.7;">Behind the Scenes</div>
+                </div>
+            </div>
+            
+            <form class="newsletter-form" onsubmit="handleSubscribe(event)">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="btn-primary" style="padding: 16px 40px;">Join</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-links">
+            <a href="#">Shipping</a>
+            <a href="#">Returns</a>
+            <a href="#">Size Guide</a>
+            <a href="#">Contact</a>
+            <a href="#">Privacy</a>
+        </div>
+        
+        <div class="social-links">
+            <a href="https://instagram.com/0flockin" target="_blank">IG</a>
+            <a href="#" target="_blank">TW</a>
+            <a href="#" target="_blank">TT</a>
+        </div>
+        
+        <p>NO FLOCKIN © 2026 — DESIGNED IN SOUTH AFRICA</p>
+    </footer>
+
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" onclick="toggleCart()"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h2>YOUR CART</h2>
+            <button class="close-cart" onclick="toggleCart()">×</button>
+        </div>
+        <div id="cart-items">
+            <!-- Cart items injected here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span id="cart-total">R0</span>
+            </div>
+            <button class="checkout-btn" onclick="checkout()">
+                Proceed to Checkout
+            </button>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast">Added to cart!</div>
+
+    <script>
+        // Cart State
+        let cart = [];
+        let selectedSizes = {};
+        
+        // Scroll Reveal
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+        
+        document.querySelectorAll('.scroll-reveal').forEach(el => observer.observe(el));
+        
+        // Size Selection
+        function selectSize(btn, size) {
+            const card = btn.closest('.product-card');
+            const productName = card.querySelector('h3').textContent;
+            selectedSizes[productName] = size;
+            
+            card.querySelectorAll('.size-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+        }
+        
+        // Color Switching
+        function switchColor(product, color) {
+            const card = document.querySelector(`#${product}-img`).closest('.product-card');
+            const img = document.querySelector(`#${product}-img`);
+            const dots = card.querySelectorAll('.color-dot');
+            
+            dots.forEach(d => d.classList.remove('active'));
+            event.target.classList.add('active');
+            
+            if (color === 'black') {
+                img.src = 'assets/tracksuit_black_flat.png';
+            } else {
+                img.src = 'assets/tracksuit_grey_flat.png';
+            }
+        }
+        
+        // Add to Cart
+        function addToCart(name, price, color) {
+            const size = selectedSizes[name] || 'M';
+            const existingItem = cart.find(item => item.name === name && item.size === size);
+            
+            if (existingItem) {
+                existingItem.qty++;
+            } else {
+                cart.push({ name, price, color, size, qty: 1 });
+            }
+            
+            updateCart();
+            showToast(`${name} (Size ${size}) added to cart`);
+        }
+        
+        // Update Cart UI
+        function updateCart() {
+            const cartItems = document.getElementById('cart-items');
+            const cartCount = document.getElementById('cart-count');
+            const cartTotal = document.getElementById('cart-total');
+            
+            cartCount.textContent = cart.reduce((sum, item) => sum + item.qty, 0);
+            
+            if (cart.length === 0) {
+                cartItems.innerHTML = '<p style="text-align:center; opacity:0.5; padding:40px 0;">Your cart is empty</p>';
+                cartTotal.textContent = 'R0';
+                return;
+            }
+            
+            let total = 0;
+            cartItems.innerHTML = cart.map((item, index) => {
+                total += item.price * item.qty;
+                return `
+                    <div class="cart-item">
+                        <img src="assets/tracksuit_${item.color}_flat.png" alt="${item.name}">
+                        <div class="cart-item-details">
+                            <h4>${item.name}</h4>
+                            <p>Size: ${item.size} • Colour: ${item.color}</p>
+                            <div class="qty-control">
+                                <button onclick="updateQty(${index}, -1)">−</button>
+                                <span>${item.qty}</span>
+                                <button onclick="updateQty(${index}, 1)">+</button>
+                            </div>
+                            <p style="margin-top:8px; font-weight:600;">R${(item.price * item.qty).toLocaleString()}</p>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+            
+            cartTotal.textContent = `R${total.toLocaleString()}`;
+        }
+        
+        // Update Quantity
+        function updateQty(index, change) {
+            cart[index].qty += change;
+            if (cart[index].qty <= 0) {
+                cart.splice(index, 1);
+            }
+            updateCart();
+        }
+        
+        // Toggle Cart
+        function toggleCart() {
+            document.querySelector('.cart-overlay').classList.toggle('active');
+            document.getElementById('cart-drawer').classList.toggle('active');
+        }
+        
+        // Checkout
+        function checkout() {
+            if (cart.length === 0) {
+                showToast('Your cart is empty');
+                return;
+            }
+            
+            // Build checkout data
+            const total = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+            const items = cart.map(item => `${item.name} (${item.size}, ${item.color}) x${item.qty}`).join('\\n');
+            
+            // You can integrate with Paystack, Yoco, or PayFast here
+            // For now, open WhatsApp with order details
+            const message = `Hi No Flockin! I'd like to order:\\n\\n${items}\\n\\nTotal: R${total.toLocaleString()}\\n\\nPlease send payment details.`;
+            window.open(`https://wa.me/27600000000?text=${encodeURIComponent(message)}`, '_blank');
+            
+            showToast('Redirecting to complete order...');
+        }
+        
+        // Size Tab Switch
+        function switchSizeTab(tab) {
+            document.querySelectorAll('.size-tab').forEach(t => t.classList.remove('active'));
+            event.target.classList.add('active');
+            
+            document.getElementById('top-table').style.display = tab === 'top' ? 'table' : 'none';
+            document.getElementById('bottom-table').style.display = tab === 'bottom' ? 'table' : 'none';
+        }
+        
+        // Newsletter
+        function handleSubscribe(e) {
+            e.preventDefault();
+            showToast("You're in the fam! Watch your inbox.");
+            e.target.reset();
+        }
+        
+        // Toast
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            toast.textContent = message;
+            toast.classList.add('show');
+            setTimeout(() => toast.classList.remove('show'), 3000);
+        }
+        
+        // Initialize
+        updateCart();
+    </script>
+</body>
+</html>
